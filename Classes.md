@@ -1,8 +1,8 @@
 Classes are a subdivision of [[Cards]] in Mythical Madness that only certain [[heroes]] can use.
 
 There are currently **10** classes in Mythical Madness. (5 for [[Plants]], 5 for [[Zombies]].)
-# Plant classes
-## <img height="24" src="https://static.wikia.nocookie.net/plantsvszombies/images/c/cd/PvZH_Guardian_Icon.png" /> Guardian 
+# Plants
+## <img height="24" src="https://static.wikia.nocookie.net/plantsvszombies/images/c/cd/PvZH_Guardian_Icon.png" /> Guardian
 
 ## <img height="24" src="https://static.wikia.nocookie.net/plantsvszombies/images/7/74/PvZH_Kabloom_Icon.png" /> Kabloom
 
